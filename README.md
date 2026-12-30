@@ -19,7 +19,7 @@ Tested on Windows 11 26H2, build 26300.10253.
 
 ## Installation
 
-1. Download `details-pane-icon-fix.wh.cpp` from this repository.
+1. Download `details-pane-icon-fix.wh.cpp` from the newest version on the [Releases](https://github.com/Yusseter/details-pane-icon-fix/releases) page.
 2. Open Windhawk and create a new local mod.
 3. Replace the mod's source with the contents of the file.
 4. Select **Compile Mod** and make sure the mod is enabled.

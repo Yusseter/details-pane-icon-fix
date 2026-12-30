@@ -11,3 +11,9 @@ tab_width = 4
 [*.{json,jsonc,yml,yaml,md}]
 indent_style = space
 indent_size = 2
+
+# Release notes
+[docs/releases/**]
+end_of_line = unset
+insert_final_newline = unset
+trim_trailing_whitespace = false
